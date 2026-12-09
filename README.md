@@ -6,7 +6,7 @@ I build software, automate bullshit, you know the vibes. Occasionally spend
 Paying for overpriced software = skill issue.
 
 *Python in the streets, Rust in the sheets.*
-Python, Rust, whatever else gets the job done. Building things that actually do something,
+Whatever else gets the job done. Building things that actually do something,
 preferably without requiring a subscription, a corporate account.
 
 Fuck bitches, get money, push commits. Stack paper, stack dependencies. 
